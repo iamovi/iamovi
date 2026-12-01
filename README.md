@@ -1,1 +1,1 @@
-<img src="assets/card-v1.svg" alt="Hasan Ovi — hobby programmer" width="460" />
+<img src="assets/card-v2.svg" alt="Hasan Ovi — hobby programmer" width="460" />
