@@ -1,5 +1,1 @@
-### `> whoami?`
-
-**hi, this is Hasan Ovi,**
-
-**i'm a hobby programmer, but i create real world projects which is fun and useful,**
+<img src="assets/card-v1.svg" alt="Hasan Ovi — hobby programmer" width="460" />
